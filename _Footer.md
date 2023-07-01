@@ -1,1 +1,3 @@
-[TrinityCoreCustomChanges.wiki](https://github.com/TrinityCore/TrinityCoreCustomChanges.wiki.git)
+## TC WIKI 
+
+[WIKI](https://github.com/TrinityCore/TrinityCoreCustomChanges/wiki)
